@@ -10,6 +10,10 @@ assert.strictEqual(checkDeadline(1100, ddl).allowed, false, "逾期后应拦截�
 // 2. 文件名校验（提示：含空格文件名测试在 v1.0.1 补丁中新增）
 assert.strictEqual(validateFilename("lab06.zip").valid, true, "正常文件名应通过");
 
+assert.strictEqual(validateFilename("作业 1.zip").valid, true);
+assert.strictEqual(validateFilename("").valid, false);
+assert.strictEqual(validateFilename("   ").valid, false);
+
 // 3. 发布提示（提示：场景三合并后请核对是否同时包含“未到发布时间”与计划时间）
 const tip = getPublishTip("2026-12-10 08:00");
 console.log("当前发布提示:", tip);
