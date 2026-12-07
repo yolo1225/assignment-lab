@@ -16,7 +16,7 @@ function checkDeadline(now, deadline) {
  * 初始 v1.0 存在缺陷：遇到含空格的文件名会误判为空文件名
  */
 function validateFilename(filename) {
-  if (!filename || filename.indexOf(" ") >= 0) {
+  if (filename.trim().length === 0) {
     return { valid: false, message: "文件名不合法" };
   }
   return { valid: true, message: "文件名有效" };
