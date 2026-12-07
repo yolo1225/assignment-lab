@@ -5,7 +5,7 @@
  * @returns {{ allowed: boolean, message: string }}
  */
 function checkDeadline(now, deadline) {
-  if (now > deadline) {
+  if (now < deadline) {
     return { allowed: false, message: "已逾期" };
   }
   return { allowed: true, message: "允许上传" };
