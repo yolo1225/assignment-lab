@@ -1,0 +1,11 @@
+{
+  "name": "assignment-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "软件工程课程作业模块教学副本",
+  "engines": { "node": ">=16" },
+  "scripts": {
+    "start": "node gateway/server.js",
+    "test": "node tests/verify.js"
+  }
+}

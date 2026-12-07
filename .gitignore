@@ -1,0 +1,14 @@
+# 项目通用规则。任务 1A 继续补齐本机配置、运行日志和仓外数据规则。
+node_modules/
+.DS_Store
+
+services/assignment/.env.local
+var/runtime/
+data/external/
+.env
+.env.*
+*.log
+*.tmp
+Thumbs.db
+.vscode/
+.idea/

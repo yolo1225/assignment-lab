@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>作业模块 · 软件工程实验</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="course">软件工程实验</p>
+      <h1>作业模块</h1>
+    </header>
+    <label class="scenario">演练时点
+      <select id="scenario">
+        <option value="scheduled">发布前</option>
+        <option value="open" selected>可提交</option>
+        <option value="closed">已逾期</option>
+      </select>
+    </label>
+    <section aria-labelledby="list-heading">
+      <h2 id="list-heading">作业列表</h2>
+      <p id="loading" role="status">正在读取作业</p>
+      <article id="assignment" hidden>
+        <h3 id="assignment-title"></h3>
+        <p id="assignment-status" class="status"></p>
+        <dl>
+          <div><dt>计划发布</dt><dd id="publish-time"></dd></div>
+          <div><dt>正式交卷</dt><dd id="submitted"></dd></div>
+          <div><dt>已评阅</dt><dd id="reviewed"></dd></div>
+        </dl>
+        <p id="review-summary" hidden></p>
+      </article>
+    </section>
+    <section aria-labelledby="check-heading">
+      <h2 id="check-heading">交卷条件检查</h2>
+      <form id="submission-form">
+        <label for="filename">文件名</label>
+        <div class="form-row">
+          <input id="filename" name="filename" placeholder="例如 lab06.zip">
+          <button type="submit">检查</button>
+        </div>
+      </form>
+      <p id="submission-result" role="status" hidden></p>
+    </section>
+  </main>
+</body>
+</html>
