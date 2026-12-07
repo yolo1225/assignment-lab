@@ -8,7 +8,7 @@ function getPublishTip(publishTime, published = false) {
   if (published) {
     return "已发布";
   }
-  return "未到发布时间";
+  return `未到发布时间 · 计划 ${publishTime}`;
 }
 
 module.exports = { getPublishTip };
